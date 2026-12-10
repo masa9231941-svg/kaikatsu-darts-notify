@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:18:19",
+  "generated_at": "2026-12-10T05:42:09",
   "stores": {
     "20332": {
       "capacity": 15,
@@ -772,10 +772,10 @@
             "p_open": 0.727
           },
           "31": {
-            "avg_free": 4.2,
-            "avg_occupancy": 10.8,
-            "n": 10,
-            "p_open": 0.7
+            "avg_free": 3.82,
+            "avg_occupancy": 11.18,
+            "n": 11,
+            "p_open": 0.636
           },
           "32": {
             "avg_free": 4.36,
@@ -956,7 +956,7 @@
           "13": {
             "avg_free": 10.0,
             "avg_occupancy": 5.0,
-            "n": 16,
+            "n": 17,
             "p_open": 1.0
           },
           "14": {
@@ -2035,8 +2035,8 @@
           }
         }
       },
-      "median_full_streak_min": 44.7,
-      "n_observations": 4041,
+      "median_full_streak_min": 45.0,
+      "n_observations": 4043,
       "name": "横浜北山田店",
       "openings_per_hour": 0.093
     },
@@ -2811,10 +2811,10 @@
             "p_open": 0.455
           },
           "31": {
-            "avg_free": 0.1,
-            "avg_occupancy": 3.9,
-            "n": 10,
-            "p_open": 0.1
+            "avg_free": 0.27,
+            "avg_occupancy": 3.73,
+            "n": 11,
+            "p_open": 0.182
           },
           "32": {
             "avg_free": 0.55,
@@ -2993,9 +2993,9 @@
             "p_open": 1.0
           },
           "13": {
-            "avg_free": 2.62,
-            "avg_occupancy": 1.38,
-            "n": 16,
+            "avg_free": 2.53,
+            "avg_occupancy": 1.47,
+            "n": 17,
             "p_open": 1.0
           },
           "14": {
@@ -4075,9 +4075,9 @@
         }
       },
       "median_full_streak_min": 119.2,
-      "n_observations": 4041,
+      "n_observations": 4043,
       "name": "百合ヶ丘店",
-      "openings_per_hour": 0.11
+      "openings_per_hour": 0.109
     },
     "20895": {
       "capacity": 4,
@@ -4850,10 +4850,10 @@
             "p_open": 0.0
           },
           "31": {
-            "avg_free": 0.1,
-            "avg_occupancy": 3.9,
-            "n": 10,
-            "p_open": 0.1
+            "avg_free": 0.09,
+            "avg_occupancy": 3.91,
+            "n": 11,
+            "p_open": 0.091
           },
           "32": {
             "avg_free": 0.09,
@@ -5032,10 +5032,10 @@
             "p_open": 0.846
           },
           "13": {
-            "avg_free": 2.25,
-            "avg_occupancy": 1.75,
-            "n": 16,
-            "p_open": 0.812
+            "avg_free": 2.35,
+            "avg_occupancy": 1.65,
+            "n": 17,
+            "p_open": 0.824
           },
           "14": {
             "avg_free": 2.4,
@@ -6113,10 +6113,10 @@
           }
         }
       },
-      "median_full_streak_min": 131.8,
-      "n_observations": 4041,
+      "median_full_streak_min": 132.6,
+      "n_observations": 4043,
       "name": "登戸駅前店",
-      "openings_per_hour": 0.11
+      "openings_per_hour": 0.109
     },
     "20903": {
       "capacity": 4,
@@ -6889,10 +6889,10 @@
             "p_open": 0.455
           },
           "31": {
-            "avg_free": 0.8,
-            "avg_occupancy": 3.2,
-            "n": 10,
-            "p_open": 0.6
+            "avg_free": 0.73,
+            "avg_occupancy": 3.27,
+            "n": 11,
+            "p_open": 0.545
           },
           "32": {
             "avg_free": 0.36,
@@ -7071,9 +7071,9 @@
             "p_open": 1.0
           },
           "13": {
-            "avg_free": 3.0,
-            "avg_occupancy": 1.0,
-            "n": 16,
+            "avg_free": 2.94,
+            "avg_occupancy": 1.06,
+            "n": 17,
             "p_open": 1.0
           },
           "14": {
@@ -8152,10 +8152,10 @@
           }
         }
       },
-      "median_full_streak_min": 99.1,
-      "n_observations": 4041,
+      "median_full_streak_min": 99.3,
+      "n_observations": 4043,
       "name": "調布南口店",
-      "openings_per_hour": 0.113
+      "openings_per_hour": 0.112
     }
   }
 }
