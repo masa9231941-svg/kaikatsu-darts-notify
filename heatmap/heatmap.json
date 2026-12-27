@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:25:01",
+  "generated_at": "2026-12-27T19:45:25",
   "stores": {
     "20332": {
       "capacity": 15,
@@ -12,10 +12,10 @@
             "p_open": 0.667
           },
           "1": {
-            "avg_free": 1.6,
-            "avg_occupancy": 13.4,
-            "n": 15,
-            "p_open": 0.533
+            "avg_free": 1.5,
+            "avg_occupancy": 13.5,
+            "n": 16,
+            "p_open": 0.5
           },
           "2": {
             "avg_free": 2.92,
@@ -1836,10 +1836,10 @@
             "p_open": 1.0
           },
           "15": {
-            "avg_free": 3.46,
-            "avg_occupancy": 11.54,
-            "n": 13,
-            "p_open": 0.846
+            "avg_free": 3.71,
+            "avg_occupancy": 11.29,
+            "n": 14,
+            "p_open": 0.857
           },
           "16": {
             "avg_free": 2.33,
@@ -1878,10 +1878,10 @@
             "p_open": 0.733
           },
           "22": {
-            "avg_free": 4.58,
-            "avg_occupancy": 10.42,
-            "n": 12,
-            "p_open": 0.917
+            "avg_free": 4.23,
+            "avg_occupancy": 10.77,
+            "n": 13,
+            "p_open": 0.846
           },
           "23": {
             "avg_free": 2.86,
@@ -1956,9 +1956,9 @@
             "p_open": 0.667
           },
           "35": {
-            "avg_free": 2.3,
-            "avg_occupancy": 12.7,
-            "n": 10,
+            "avg_free": 2.18,
+            "avg_occupancy": 12.82,
+            "n": 11,
             "p_open": 1.0
           },
           "36": {
@@ -2035,8 +2035,8 @@
           }
         }
       },
-      "median_full_streak_min": 45.9,
-      "n_observations": 4100,
+      "median_full_streak_min": 46.0,
+      "n_observations": 4104,
       "name": "横浜北山田店",
       "openings_per_hour": 0.081
     },
@@ -2051,10 +2051,10 @@
             "p_open": 0.0
           },
           "1": {
-            "avg_free": 0.13,
-            "avg_occupancy": 3.87,
-            "n": 15,
-            "p_open": 0.067
+            "avg_free": 0.12,
+            "avg_occupancy": 3.88,
+            "n": 16,
+            "p_open": 0.062
           },
           "2": {
             "avg_free": 0.31,
@@ -3875,10 +3875,10 @@
             "p_open": 0.857
           },
           "15": {
-            "avg_free": 1.38,
-            "avg_occupancy": 2.62,
-            "n": 13,
-            "p_open": 0.846
+            "avg_free": 1.36,
+            "avg_occupancy": 2.64,
+            "n": 14,
+            "p_open": 0.857
           },
           "16": {
             "avg_free": 0.87,
@@ -3917,10 +3917,10 @@
             "p_open": 0.533
           },
           "22": {
-            "avg_free": 0.67,
-            "avg_occupancy": 3.33,
-            "n": 12,
-            "p_open": 0.5
+            "avg_free": 0.69,
+            "avg_occupancy": 3.31,
+            "n": 13,
+            "p_open": 0.538
           },
           "23": {
             "avg_free": 0.57,
@@ -3995,10 +3995,10 @@
             "p_open": 0.444
           },
           "35": {
-            "avg_free": 0.6,
-            "avg_occupancy": 3.4,
-            "n": 10,
-            "p_open": 0.6
+            "avg_free": 0.64,
+            "avg_occupancy": 3.36,
+            "n": 11,
+            "p_open": 0.636
           },
           "36": {
             "avg_free": 0.22,
@@ -4074,10 +4074,10 @@
           }
         }
       },
-      "median_full_streak_min": 125.9,
-      "n_observations": 4100,
+      "median_full_streak_min": 126.2,
+      "n_observations": 4104,
       "name": "百合ヶ丘店",
-      "openings_per_hour": 0.098
+      "openings_per_hour": 0.097
     },
     "20895": {
       "capacity": 4,
@@ -4090,10 +4090,10 @@
             "p_open": 0.583
           },
           "1": {
-            "avg_free": 0.8,
-            "avg_occupancy": 3.2,
-            "n": 15,
-            "p_open": 0.733
+            "avg_free": 0.75,
+            "avg_occupancy": 3.25,
+            "n": 16,
+            "p_open": 0.688
           },
           "2": {
             "avg_free": 0.46,
@@ -5914,10 +5914,10 @@
             "p_open": 0.786
           },
           "15": {
-            "avg_free": 1.31,
-            "avg_occupancy": 2.69,
-            "n": 13,
-            "p_open": 0.769
+            "avg_free": 1.21,
+            "avg_occupancy": 2.79,
+            "n": 14,
+            "p_open": 0.714
           },
           "16": {
             "avg_free": 0.47,
@@ -5956,10 +5956,10 @@
             "p_open": 0.333
           },
           "22": {
-            "avg_free": 0.58,
-            "avg_occupancy": 3.42,
-            "n": 12,
-            "p_open": 0.333
+            "avg_free": 0.54,
+            "avg_occupancy": 3.46,
+            "n": 13,
+            "p_open": 0.308
           },
           "23": {
             "avg_free": 0.43,
@@ -6034,10 +6034,10 @@
             "p_open": 0.222
           },
           "35": {
-            "avg_free": 0.3,
-            "avg_occupancy": 3.7,
-            "n": 10,
-            "p_open": 0.2
+            "avg_free": 0.27,
+            "avg_occupancy": 3.73,
+            "n": 11,
+            "p_open": 0.182
           },
           "36": {
             "avg_free": 0.33,
@@ -6114,9 +6114,9 @@
         }
       },
       "median_full_streak_min": 142.3,
-      "n_observations": 4100,
+      "n_observations": 4104,
       "name": "登戸駅前店",
-      "openings_per_hour": 0.098
+      "openings_per_hour": 0.097
     },
     "20903": {
       "capacity": 4,
@@ -6129,10 +6129,10 @@
             "p_open": 0.583
           },
           "1": {
-            "avg_free": 1.67,
-            "avg_occupancy": 2.33,
-            "n": 15,
-            "p_open": 0.733
+            "avg_free": 1.56,
+            "avg_occupancy": 2.44,
+            "n": 16,
+            "p_open": 0.688
           },
           "2": {
             "avg_free": 1.38,
@@ -7953,10 +7953,10 @@
             "p_open": 0.857
           },
           "15": {
-            "avg_free": 2.08,
-            "avg_occupancy": 1.92,
-            "n": 13,
-            "p_open": 0.769
+            "avg_free": 2.14,
+            "avg_occupancy": 1.86,
+            "n": 14,
+            "p_open": 0.786
           },
           "16": {
             "avg_free": 1.6,
@@ -7995,10 +7995,10 @@
             "p_open": 0.467
           },
           "22": {
-            "avg_free": 0.75,
-            "avg_occupancy": 3.25,
-            "n": 12,
-            "p_open": 0.5
+            "avg_free": 0.69,
+            "avg_occupancy": 3.31,
+            "n": 13,
+            "p_open": 0.462
           },
           "23": {
             "avg_free": 0.79,
@@ -8073,10 +8073,10 @@
             "p_open": 0.333
           },
           "35": {
-            "avg_free": 0.5,
-            "avg_occupancy": 3.5,
-            "n": 10,
-            "p_open": 0.3
+            "avg_free": 0.45,
+            "avg_occupancy": 3.55,
+            "n": 11,
+            "p_open": 0.273
           },
           "36": {
             "avg_free": 0.67,
@@ -8153,9 +8153,9 @@
         }
       },
       "median_full_streak_min": 108.8,
-      "n_observations": 4100,
+      "n_observations": 4104,
       "name": "調布南口店",
-      "openings_per_hour": 0.102
+      "openings_per_hour": 0.101
     }
   }
 }
